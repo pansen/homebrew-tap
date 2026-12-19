@@ -1,8 +1,8 @@
 class AgentScripts < Formula
   desc "Wrappers that run AI coding agents inside the nono sandbox"
   homepage "https://github.com/pansen/agent-scripts"
-  url "https://github.com/pansen/agent-scripts/archive/refs/tags/v2026.12.15.0617.tar.gz"
-  sha256 "facaf102deb455dfb2fc2677724efb1138ded739e0c5ff9aa68c62b576ae0428"
+  url "https://github.com/pansen/agent-scripts/archive/refs/tags/v2026.12.19.1459.tar.gz"
+  sha256 "91f4ac07cb5e48620af2c63d1ae9a96dce716ad518f9c5ddc91f24cee7ae938b"
   license "MIT"
   head "https://github.com/pansen/agent-scripts.git", branch: "main"
 
